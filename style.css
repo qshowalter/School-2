@@ -1,0 +1,110 @@
+h4 {
+border-radius:30px;
+  background:cornflowerblue;
+}                                                                                                                                                                                    h1 {
+  font-size:120px;
+  font-family:Impact;
+  text-align:center;
+  padding:0px;
+background:deepskyblue;
+  border-radius:30px;
+
+}
+*{
+font-family:Impact;
+background:lightblue;
+text-align:center
+
+}
+#question{
+  font-size:40px;
+
+
+   
+ 
+}
+#input {
+
+  font-size:100px;
+}
+h2{
+    padding:0px; 
+    text-align:center;
+    position:relative;
+    bottom:40px;
+    font-size:40px;
+    
+}
+h3{
+  font-size:50px;
+  background-color:cornflowerblue;
+  border-radius:30px;
+}
+img{
+  display:inline-block;
+  width: 500px;
+    border-radius:30px;
+    background:cornflowerblue;
+}
+p {
+  display: inline-block;
+  width:300px;
+  font-size:30px;
+  height:245px;
+
+  
+}
+#Womens { width:320px;}
+
+#gear { width:370px;}
+
+#example { 
+  border-radius:5px;
+  width:750px;
+}
+#field {
+  width:500px;
+  font-size:37px;
+}
+
+#rules {
+
+  width:600px;
+}
+
+#logo {
+
+  width:600px;
+}
+hr {
+height:5px;
+  opacity:1;
+  color:black
+  background:black;
+}
+
+.input {
+  font-size:30px;
+  display:inline-block;
+}
+#head {
+
+  width:200px;
+}
+#life {
+  position:relative;
+  top:60px;
+}
+.t{
+
+  font-size:40px
+}
+#p {
+
+  font-size:35px;
+}
+
+h4 {
+
+  font-size:45px;
+}
